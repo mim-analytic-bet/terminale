@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-28T08:05+00:00",
+ "aggiornato": "2026-11-28T13:58+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
@@ -538,8 +538,8 @@
    "casa": "Real Betis Balompié",
    "ospite": "Rayo Vallecano de Madrid",
    "giorno": "2026-11-28",
-   "ora": "14:00",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   },
