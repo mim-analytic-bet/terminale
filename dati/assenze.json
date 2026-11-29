@@ -1,53 +1,9 @@
 {
- "aggiornato": "2026-11-29T13:58+00:00",
+ "aggiornato": "2026-11-29T23:10+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
  "partite": [
-  {
-   "id": 558517,
-   "lega": "serie-a",
-   "casa": "Udinese Calcio",
-   "ospite": "ACF Fiorentina",
-   "giorno": "2026-11-29",
-   "ora": null,
-   "stato": "FINISHED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
-   "id": 558509,
-   "lega": "serie-a",
-   "casa": "US Sassuolo Calcio",
-   "ospite": "SSC Napoli",
-   "giorno": "2026-11-29",
-   "ora": "15:00",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
-   "id": 558512,
-   "lega": "serie-a",
-   "casa": "AS Roma",
-   "ospite": "AC Monza",
-   "giorno": "2026-11-29",
-   "ora": "18:00",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
-   "id": 558511,
-   "lega": "serie-a",
-   "casa": "Como 1907",
-   "ospite": "Juventus FC",
-   "giorno": "2026-11-29",
-   "ora": "20:45",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
   {
    "id": 558516,
    "lega": "serie-a",
@@ -176,72 +132,6 @@
    "ospite": "Cagliari Calcio",
    "giorno": "2026-12-07",
    "ora": "20:45",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
-   "id": 560656,
-   "lega": "premier",
-   "casa": "Everton FC",
-   "ospite": "Liverpool FC",
-   "giorno": "2026-11-29",
-   "ora": null,
-   "stato": "FINISHED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
-   "id": 560657,
-   "lega": "premier",
-   "casa": "Fulham FC",
-   "ospite": "AFC Bournemouth",
-   "giorno": "2026-11-29",
-   "ora": "15:05",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
-   "id": 560659,
-   "lega": "premier",
-   "casa": "Brighton & Hove Albion FC",
-   "ospite": "Newcastle United FC",
-   "giorno": "2026-11-29",
-   "ora": "15:05",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
-   "id": 560660,
-   "lega": "premier",
-   "casa": "Sunderland AFC",
-   "ospite": "Tottenham Hotspur FC",
-   "giorno": "2026-11-29",
-   "ora": "15:05",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
-   "id": 560661,
-   "lega": "premier",
-   "casa": "Crystal Palace FC",
-   "ospite": "Hull City AFC",
-   "giorno": "2026-11-29",
-   "ora": "15:05",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
-   "id": 560654,
-   "lega": "premier",
-   "casa": "Arsenal FC",
-   "ospite": "Manchester City FC",
-   "giorno": "2026-11-29",
-   "ora": "17:30",
    "stato": "TIMED",
    "assenze": null,
    "controllato": null
@@ -467,50 +357,6 @@
    "controllato": null
   },
   {
-   "id": 564761,
-   "lega": "liga",
-   "casa": "Valencia CF",
-   "ospite": "CA Osasuna",
-   "giorno": "2026-11-29",
-   "ora": null,
-   "stato": "IN_PLAY",
-   "assenze": null,
-   "controllato": null
-  },
-  {
-   "id": 564766,
-   "lega": "liga",
-   "casa": "RC Deportivo La Coruña",
-   "ospite": "FC Barcelona",
-   "giorno": "2026-11-29",
-   "ora": "16:15",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
-   "id": 564758,
-   "lega": "liga",
-   "casa": "RC Celta de Vigo",
-   "ospite": "Villarreal CF",
-   "giorno": "2026-11-29",
-   "ora": "18:30",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
-   "id": 564764,
-   "lega": "liga",
-   "casa": "Real Sociedad de Fútbol",
-   "ospite": "Sevilla FC",
-   "giorno": "2026-11-29",
-   "ora": "21:00",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
    "id": 564763,
    "lega": "liga",
    "casa": "RCD Espanyol de Barcelona",
@@ -665,39 +511,6 @@
    "controllato": null
   },
   {
-   "id": 565873,
-   "lega": "bundesliga",
-   "casa": "SC Freiburg",
-   "ospite": "RB Leipzig",
-   "giorno": "2026-11-29",
-   "ora": "15:30",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
-   "id": 565871,
-   "lega": "bundesliga",
-   "casa": "TSG 1899 Hoffenheim",
-   "ospite": "FC Augsburg",
-   "giorno": "2026-11-29",
-   "ora": "17:30",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
-   "id": 565872,
-   "lega": "bundesliga",
-   "casa": "Borussia Dortmund",
-   "ospite": "Bayer 04 Leverkusen",
-   "giorno": "2026-11-29",
-   "ora": "19:30",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
    "id": 565882,
    "lega": "bundesliga",
    "casa": "FC Bayern München",
@@ -792,39 +605,6 @@
    "ospite": "VfB Stuttgart",
    "giorno": "2026-12-06",
    "ora": "17:30",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
-   "id": 559619,
-   "lega": "ligue1",
-   "casa": "AJ Auxerre",
-   "ospite": "Olympique de Marseille",
-   "giorno": "2026-11-29",
-   "ora": "15:00",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
-   "id": 559618,
-   "lega": "ligue1",
-   "casa": "Toulouse FC",
-   "ospite": "Stade Rennais FC 1901",
-   "giorno": "2026-11-29",
-   "ora": "17:15",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
-   "id": 559615,
-   "lega": "ligue1",
-   "casa": "Olympique Lyonnais",
-   "ospite": "AS Monaco FC",
-   "giorno": "2026-11-29",
-   "ora": "20:45",
    "stato": "TIMED",
    "assenze": null,
    "controllato": null
