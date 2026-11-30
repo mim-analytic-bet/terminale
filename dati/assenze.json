@@ -1,31 +1,9 @@
 {
- "aggiornato": "2026-11-30T14:25+00:00",
+ "aggiornato": "2026-11-30T23:28+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
  "partite": [
-  {
-   "id": 558516,
-   "lega": "serie-a",
-   "casa": "US Lecce",
-   "ospite": "Atalanta BC",
-   "giorno": "2026-11-30",
-   "ora": "18:30",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
-   "id": 558510,
-   "lega": "serie-a",
-   "casa": "Cagliari Calcio",
-   "ospite": "AC Milan",
-   "giorno": "2026-11-30",
-   "ora": "20:45",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
   {
    "id": 558502,
    "lega": "serie-a",
@@ -131,6 +109,17 @@
    "casa": "ACF Fiorentina",
    "ospite": "Cagliari Calcio",
    "giorno": "2026-12-07",
+   "ora": "20:45",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 558491,
+   "lega": "serie-a",
+   "casa": "Udinese Calcio",
+   "ospite": "Frosinone Calcio",
+   "giorno": "2026-12-11",
    "ora": "20:45",
    "stato": "TIMED",
    "assenze": null,
@@ -357,17 +346,6 @@
    "controllato": null
   },
   {
-   "id": 564763,
-   "lega": "liga",
-   "casa": "RCD Espanyol de Barcelona",
-   "ospite": "Getafe CF",
-   "giorno": "2026-11-30",
-   "ora": "21:00",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
    "id": 564855,
    "lega": "liga",
    "casa": "Real Sociedad de Fútbol",
@@ -511,6 +489,17 @@
    "controllato": null
   },
   {
+   "id": 564783,
+   "lega": "liga",
+   "casa": "Elche CF",
+   "ospite": "Sevilla FC",
+   "giorno": "2026-12-11",
+   "ora": "21:00",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
    "id": 565882,
    "lega": "bundesliga",
    "casa": "FC Bayern München",
@@ -610,6 +599,17 @@
    "controllato": null
   },
   {
+   "id": 565888,
+   "lega": "bundesliga",
+   "casa": "Hamburger SV",
+   "ospite": "FC Schalke 04",
+   "giorno": "2026-12-11",
+   "ora": "20:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
    "id": 559609,
    "lega": "ligue1",
    "casa": "Toulouse FC",
@@ -703,6 +703,17 @@
    "casa": "Olympique de Marseille",
    "ospite": "OGC Nice",
    "giorno": "2026-12-06",
+   "ora": "20:45",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 559602,
+   "lega": "ligue1",
+   "casa": "AJ Auxerre",
+   "ospite": "Toulouse FC",
+   "giorno": "2026-12-11",
    "ora": "20:45",
    "stato": "TIMED",
    "assenze": null,
