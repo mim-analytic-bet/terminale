@@ -23,6 +23,8 @@ Per decisione di Domenico sono stati rimossi dal repository, dalla cronologia e 
 
 ## Ultima attività importante
 
+**01/12/2026 — Risultati 27-30/11 (provvisori, dal web):** esito più probabile azzeccato 25/48, Brier 0,628, proposte 1 vinta su 8. Risultati non salvati nel repo; CSV fermi al 23/11. Aperto: verifica dai CSV dopo lo scarico del 3/12, su decisione di Domenico. Dettagli in `docs/REGISTRO_ATTIVITA.md`.
+
 **28/11/2026 — Assenze del turno 28-30/11:** registrate altre 34 partite (41 su 48 in totale) da schede Sports Mole del 26-28/11, fonte unica. Mancano Cagliari-Milan, Venezia-Bologna, Lecce-Atalanta, Espanyol-Getafe, Levante-Racing, Paderborn-Schalke, Friburgo-Lipsia. Aperto: Premier 12ª giornata non visibile sul sito (orari mancanti), record Toulouse-Rennes non abbinato per il nome, date openfootball divergenti per LaLiga e Venezia-Bologna. Assenze solo informative, modello e soglie invariati; 41 test e test interfaccia ok. Dettagli in `docs/REGISTRO_ATTIVITA.md`.
 
 **27/11/2026 — Coppe concluse e nuovo turno:** CL ed EL della 5ª giornata tutte finite; football-data di nuovo aggiornato fino al 23/11. Assenze registrate per 7 partite del turno 27-29/11 (restano circa 42 senza record); verifica di giornata 20-23/11 salvata in `docs/VERIFICA_GIORNATA_2026-11-20_23.md`. Verifica di giornata sui campionati (risultati 20-23/11 ora disponibili in `dati/*.csv`) da fare dopo decisione di Domenico sul file dei risultati inseriti a mano.
