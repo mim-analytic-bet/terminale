@@ -1,20 +1,9 @@
 {
- "aggiornato": "2026-12-04T14:12+00:00",
+ "aggiornato": "2026-12-04T23:19+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
  "partite": [
-  {
-   "id": 558502,
-   "lega": "serie-a",
-   "casa": "Bologna FC 1909",
-   "ospite": "AS Roma",
-   "giorno": "2026-12-04",
-   "ora": "20:45",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
   {
    "id": 558507,
    "lega": "serie-a",
@@ -445,17 +434,6 @@
    "controllato": null
   },
   {
-   "id": 564770,
-   "lega": "liga",
-   "casa": "Deportivo Alavés",
-   "ospite": "RCD Espanyol de Barcelona",
-   "giorno": "2026-12-04",
-   "ora": "21:00",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
    "id": 564772,
    "lega": "liga",
    "casa": "Real Racing Club de Santander",
@@ -676,17 +654,6 @@
    "controllato": null
   },
   {
-   "id": 565882,
-   "lega": "bundesliga",
-   "casa": "FC Bayern München",
-   "ospite": "SC Paderborn 07",
-   "giorno": "2026-12-04",
-   "ora": "20:30",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
    "id": 565875,
    "lega": "bundesliga",
    "casa": "1. FC Union Berlin",
@@ -869,17 +836,6 @@
    "ospite": "Bayer 04 Leverkusen",
    "giorno": "2026-12-13",
    "ora": "19:30",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
-   "id": 559609,
-   "lega": "ligue1",
-   "casa": "Toulouse FC",
-   "ospite": "Paris Saint-Germain FC",
-   "giorno": "2026-12-04",
-   "ora": "20:45",
    "stato": "TIMED",
    "assenze": null,
    "controllato": null
