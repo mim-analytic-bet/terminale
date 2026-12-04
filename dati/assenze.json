@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-03T15:19+00:00",
+ "aggiornato": "2026-12-04T00:08+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
@@ -203,12 +203,23 @@
    "controllato": null
   },
   {
-   "id": 560662,
-   "lega": "premier",
-   "casa": "Tottenham Hotspur FC",
-   "ospite": "Fulham FC",
-   "giorno": "2026-12-03",
-   "ora": "21:00",
+   "id": 558497,
+   "lega": "serie-a",
+   "casa": "Atalanta BC",
+   "ospite": "Genoa CFC",
+   "giorno": "2026-12-14",
+   "ora": "18:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 558496,
+   "lega": "serie-a",
+   "casa": "Juventus FC",
+   "ospite": "AC Monza",
+   "giorno": "2026-12-14",
+   "ora": "20:45",
    "stato": "TIMED",
    "assenze": null,
    "controllato": null
@@ -418,6 +429,17 @@
    "ospite": "Manchester United FC",
    "giorno": "2026-12-13",
    "ora": "20:00",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 560684,
+   "lega": "premier",
+   "casa": "Hull City AFC",
+   "ospite": "Tottenham Hotspur FC",
+   "giorno": "2026-12-14",
+   "ora": "21:00",
    "stato": "TIMED",
    "assenze": null,
    "controllato": null
@@ -637,6 +659,17 @@
    "casa": "Real Madrid CF",
    "ospite": "CA Osasuna",
    "giorno": "2026-12-13",
+   "ora": "21:00",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 564778,
+   "lega": "liga",
+   "casa": "RCD Espanyol de Barcelona",
+   "ospite": "RC Celta de Vigo",
+   "giorno": "2026-12-14",
    "ora": "21:00",
    "stato": "TIMED",
    "assenze": null,
