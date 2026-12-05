@@ -7361,8 +7361,8 @@ let LETTURA_ATTUALE = 1;
     let TIMER_TORTA = null;
     let PARTITA_CORRENTE = null;
 
-    /*META*/const DATA_META = {"aggiornato": "2026-12-04T23:20+00:00", "dati_fino": {"serie-a": "2026-11-30", "premier": "2026-11-29", "liga": "2026-11-30", "bundesliga": "2026-11-29", "ligue1": "2026-11-29"}, "avvisi": ["Versione di verifica interna: diritti delle fonti e calendario ufficiale da verificare; condivisione e vendita non abilitate.", "Serie A (Italia): 14ª Giornata ha partite con giorno/orario da confermare", "Serie A (Italia): 14ª Giornata ha date da verificare", "Serie A (Italia): 15ª Giornata ha partite con giorno/orario da confermare", "Serie A (Italia): 15ª Giornata ha date da verificare", "Premier League (Inghilterra): 15ª Giornata ha partite con giorno/orario da confermare", "Premier League (Inghilterra): 15ª Giornata ha date da verificare", "LaLiga (Spagna): 15ª Giornata ha partite con giorno/orario da confermare", "LaLiga (Spagna): 15ª Giornata ha date da verificare", "LaLiga (Spagna): 16ª Giornata ha partite con giorno/orario da confermare", "LaLiga (Spagna): 16ª Giornata ha date da verificare", "Bundesliga (Germania): 13ª Giornata ha partite con giorno/orario da confermare", "Bundesliga (Germania): 13ª Giornata ha date da verificare", "Ligue 1 (Francia): 14ª Giornata ha partite con giorno/orario da confermare", "Ligue 1 (Francia): 14ª Giornata ha date da verificare"], "config_id": "baseline-effettiva-2026-11-15-v1", "versione_modello": "2.2.1", "parametri_congelati": true, "anteprima": false, "fonti_verificate": false};/*ENDMETA*/
-    /*TRACK*/const DATA_TRACK = {"leghe": {"Serie A": {"n": 70, "brier_modello": 0.5239, "hit_1x2": 65.7, "brier_mercato": 0.4868, "brier_modello_su_stesse": 0.5239, "n_mercato": 70, "calibrazione": [{"fascia": "0-20%", "n": 30, "previsto": 14.5, "reale": 6.7}, {"fascia": "20-35%", "n": 107, "previsto": 26.6, "reale": 21.5}, {"fascia": "35-50%", "n": 69, "previsto": 43.6, "reale": 55.1}, {"fascia": "50-65%", "n": 92, "previsto": 57.2, "reale": 53.3}, {"fascia": "65-80%", "n": 52, "previsto": 69.1, "reale": 69.2}], "value_giocate": 87, "value_roi": -27.8}, "Premier League": {"n": 60, "brier_modello": 0.6178, "hit_1x2": 51.7, "brier_mercato": 0.6142, "brier_modello_su_stesse": 0.6178, "n_mercato": 60, "calibrazione": [{"fascia": "0-20%", "n": 13, "previsto": 16.0, "reale": 7.7}, {"fascia": "20-35%", "n": 104, "previsto": 27.4, "reale": 26.9}, {"fascia": "35-50%", "n": 73, "previsto": 43.6, "reale": 42.5}, {"fascia": "50-65%", "n": 93, "previsto": 57.2, "reale": 47.3}, {"fascia": "65-80%", "n": 17, "previsto": 69.1, "reale": 41.2}], "value_giocate": 73, "value_roi": 7.1}, "LaLiga": {"n": 78, "brier_modello": 0.5948, "hit_1x2": 50.0, "brier_mercato": 0.5528, "brier_modello_su_stesse": 0.5948, "n_mercato": 78, "calibrazione": [{"fascia": "0-20%", "n": 37, "previsto": 15.3, "reale": 16.2}, {"fascia": "20-35%", "n": 123, "previsto": 27.8, "reale": 28.5}, {"fascia": "35-50%", "n": 91, "previsto": 42.4, "reale": 41.8}, {"fascia": "50-65%", "n": 102, "previsto": 56.5, "reale": 60.8}, {"fascia": "65-80%", "n": 36, "previsto": 71.1, "reale": 72.2}, {"fascia": "80-100%", "n": 1, "previsto": 86.5, "reale": 100.0}], "value_giocate": 91, "value_roi": -30.1}, "Bundesliga": {"n": 45, "brier_modello": 0.6249, "hit_1x2": 55.6, "brier_mercato": 0.5955, "brier_modello_su_stesse": 0.6249, "n_mercato": 45, "calibrazione": [{"fascia": "0-20%", "n": 39, "previsto": 14.1, "reale": 25.6}, {"fascia": "20-35%", "n": 49, "previsto": 25.6, "reale": 18.4}, {"fascia": "35-50%", "n": 23, "previsto": 43.5, "reale": 56.5}, {"fascia": "50-65%", "n": 56, "previsto": 58.3, "reale": 57.1}, {"fascia": "65-80%", "n": 50, "previsto": 71.5, "reale": 60.0}, {"fascia": "80-100%", "n": 8, "previsto": 82.9, "reale": 75.0}], "value_giocate": 58, "value_roi": 29.6}, "Ligue 1": {"n": 54, "brier_modello": 0.5687, "hit_1x2": 51.9, "brier_mercato": 0.5507, "brier_modello_su_stesse": 0.5687, "n_mercato": 54, "calibrazione": [{"fascia": "0-20%", "n": 10, "previsto": 15.1, "reale": 10.0}, {"fascia": "20-35%", "n": 89, "previsto": 26.3, "reale": 22.5}, {"fascia": "35-50%", "n": 58, "previsto": 41.5, "reale": 41.4}, {"fascia": "50-65%", "n": 75, "previsto": 58.0, "reale": 57.3}, {"fascia": "65-80%", "n": 38, "previsto": 70.6, "reale": 68.4}], "value_giocate": 77, "value_roi": -9.6}}, "totale": {"n": 307, "brier_modello": 0.583, "hit_1x2": 55.0, "brier_mercato": 0.5556, "brier_modello_su_stesse": 0.583, "n_mercato": 307, "calibrazione": [{"fascia": "0-20%", "n": 129, "previsto": 14.8, "reale": 15.5}, {"fascia": "20-35%", "n": 472, "previsto": 26.9, "reale": 24.4}, {"fascia": "35-50%", "n": 314, "previsto": 42.9, "reale": 45.9}, {"fascia": "50-65%", "n": 418, "previsto": 57.3, "reale": 55.0}, {"fascia": "65-80%", "n": 193, "previsto": 70.4, "reale": 64.8}, {"fascia": "80-100%", "n": 9, "previsto": 83.3, "reale": 77.8}], "value_giocate": 386, "value_roi": -9.5}, "live": {"registrate": 73, "valutate": 14, "senza_prova_temporale": 58, "hit_1x2": 50.0, "brier": 0.5971}, "proposte": {"registrate": 30, "valutate": 29, "per_tipo": {"P1": {"registrate": 15, "valutate": 15, "vinte": 6, "prob_media": 0.351, "brier": 0.239}, "quota:equa": {"registrate": 23, "valutate": 23, "vinte": 6, "prob_media": 0.3213, "brier": 0.1862}, "P2": {"registrate": 7, "valutate": 7, "vinte": 1, "prob_media": 0.2951, "brier": 0.1456}, "P2S": {"registrate": 8, "valutate": 7, "vinte": 1, "prob_media": 0.2499, "brier": 0.1325}, "quota:reale": {"registrate": 7, "valutate": 6, "vinte": 2, "prob_media": 0.2817, "brier": 0.2083}}, "settimane": {"2026-11-16": {"registrate": 16, "valutate": 16}, "2026-11-23": {"registrate": 7, "valutate": 7}, "2026-11-30": {"registrate": 7, "valutate": 6}}, "fasce": [{"fascia": "meno del 20%", "n": 1, "previsto": 19.4, "reale": 0.0}, {"fascia": "20-30%", "n": 10, "previsto": 27.1, "reale": 20.0}, {"fascia": "30-40%", "n": 18, "previsto": 34.3, "reale": 33.3}, {"fascia": "40% o piu'", "n": 0, "previsto": null, "reale": null}], "min_campione": 30, "traguardi": [30, 100, 400, 1600]}, "apprendimento": {"w": 1.0, "a": 0.0, "storia": [], "modalita": "congelata", "config_id": "baseline-effettiva-2026-11-15-v1"}, "aggiornato": "04/12/2026 23:20"};/*ENDTRACK*/
+    /*META*/const DATA_META = {"aggiornato": "2026-12-05T08:10+00:00", "dati_fino": {"serie-a": "2026-11-30", "premier": "2026-11-29", "liga": "2026-11-30", "bundesliga": "2026-11-29", "ligue1": "2026-11-29"}, "avvisi": ["Versione di verifica interna: diritti delle fonti e calendario ufficiale da verificare; condivisione e vendita non abilitate.", "Serie A (Italia): 14ª Giornata ha partite con giorno/orario da confermare", "Serie A (Italia): 14ª Giornata ha date da verificare", "Serie A (Italia): 15ª Giornata ha partite con giorno/orario da confermare", "Serie A (Italia): 15ª Giornata ha date da verificare", "Premier League (Inghilterra): 15ª Giornata ha partite con giorno/orario da confermare", "Premier League (Inghilterra): 15ª Giornata ha date da verificare", "LaLiga (Spagna): 15ª Giornata ha partite con giorno/orario da confermare", "LaLiga (Spagna): 15ª Giornata ha date da verificare", "LaLiga (Spagna): 16ª Giornata ha partite con giorno/orario da confermare", "LaLiga (Spagna): 16ª Giornata ha date da verificare", "Bundesliga (Germania): 13ª Giornata ha partite con giorno/orario da confermare", "Bundesliga (Germania): 13ª Giornata ha date da verificare", "Ligue 1 (Francia): 14ª Giornata ha partite con giorno/orario da confermare", "Ligue 1 (Francia): 14ª Giornata ha date da verificare"], "config_id": "baseline-effettiva-2026-11-15-v1", "versione_modello": "2.2.1", "parametri_congelati": true, "anteprima": false, "fonti_verificate": false};/*ENDMETA*/
+    /*TRACK*/const DATA_TRACK = {"leghe": {"Serie A": {"n": 70, "brier_modello": 0.5239, "hit_1x2": 65.7, "brier_mercato": 0.4868, "brier_modello_su_stesse": 0.5239, "n_mercato": 70, "calibrazione": [{"fascia": "0-20%", "n": 30, "previsto": 14.5, "reale": 6.7}, {"fascia": "20-35%", "n": 107, "previsto": 26.6, "reale": 21.5}, {"fascia": "35-50%", "n": 69, "previsto": 43.6, "reale": 55.1}, {"fascia": "50-65%", "n": 92, "previsto": 57.2, "reale": 53.3}, {"fascia": "65-80%", "n": 52, "previsto": 69.1, "reale": 69.2}], "value_giocate": 87, "value_roi": -27.8}, "Premier League": {"n": 60, "brier_modello": 0.6178, "hit_1x2": 51.7, "brier_mercato": 0.6142, "brier_modello_su_stesse": 0.6178, "n_mercato": 60, "calibrazione": [{"fascia": "0-20%", "n": 13, "previsto": 16.0, "reale": 7.7}, {"fascia": "20-35%", "n": 104, "previsto": 27.4, "reale": 26.9}, {"fascia": "35-50%", "n": 73, "previsto": 43.6, "reale": 42.5}, {"fascia": "50-65%", "n": 93, "previsto": 57.2, "reale": 47.3}, {"fascia": "65-80%", "n": 17, "previsto": 69.1, "reale": 41.2}], "value_giocate": 73, "value_roi": 7.1}, "LaLiga": {"n": 78, "brier_modello": 0.5948, "hit_1x2": 50.0, "brier_mercato": 0.5528, "brier_modello_su_stesse": 0.5948, "n_mercato": 78, "calibrazione": [{"fascia": "0-20%", "n": 37, "previsto": 15.3, "reale": 16.2}, {"fascia": "20-35%", "n": 123, "previsto": 27.8, "reale": 28.5}, {"fascia": "35-50%", "n": 91, "previsto": 42.4, "reale": 41.8}, {"fascia": "50-65%", "n": 102, "previsto": 56.5, "reale": 60.8}, {"fascia": "65-80%", "n": 36, "previsto": 71.1, "reale": 72.2}, {"fascia": "80-100%", "n": 1, "previsto": 86.5, "reale": 100.0}], "value_giocate": 91, "value_roi": -30.1}, "Bundesliga": {"n": 45, "brier_modello": 0.6249, "hit_1x2": 55.6, "brier_mercato": 0.5955, "brier_modello_su_stesse": 0.6249, "n_mercato": 45, "calibrazione": [{"fascia": "0-20%", "n": 39, "previsto": 14.1, "reale": 25.6}, {"fascia": "20-35%", "n": 49, "previsto": 25.6, "reale": 18.4}, {"fascia": "35-50%", "n": 23, "previsto": 43.5, "reale": 56.5}, {"fascia": "50-65%", "n": 56, "previsto": 58.3, "reale": 57.1}, {"fascia": "65-80%", "n": 50, "previsto": 71.5, "reale": 60.0}, {"fascia": "80-100%", "n": 8, "previsto": 82.9, "reale": 75.0}], "value_giocate": 58, "value_roi": 29.6}, "Ligue 1": {"n": 54, "brier_modello": 0.5687, "hit_1x2": 51.9, "brier_mercato": 0.5507, "brier_modello_su_stesse": 0.5687, "n_mercato": 54, "calibrazione": [{"fascia": "0-20%", "n": 10, "previsto": 15.1, "reale": 10.0}, {"fascia": "20-35%", "n": 89, "previsto": 26.3, "reale": 22.5}, {"fascia": "35-50%", "n": 58, "previsto": 41.5, "reale": 41.4}, {"fascia": "50-65%", "n": 75, "previsto": 58.0, "reale": 57.3}, {"fascia": "65-80%", "n": 38, "previsto": 70.6, "reale": 68.4}], "value_giocate": 77, "value_roi": -9.6}}, "totale": {"n": 307, "brier_modello": 0.583, "hit_1x2": 55.0, "brier_mercato": 0.5556, "brier_modello_su_stesse": 0.583, "n_mercato": 307, "calibrazione": [{"fascia": "0-20%", "n": 129, "previsto": 14.8, "reale": 15.5}, {"fascia": "20-35%", "n": 472, "previsto": 26.9, "reale": 24.4}, {"fascia": "35-50%", "n": 314, "previsto": 42.9, "reale": 45.9}, {"fascia": "50-65%", "n": 418, "previsto": 57.3, "reale": 55.0}, {"fascia": "65-80%", "n": 193, "previsto": 70.4, "reale": 64.8}, {"fascia": "80-100%", "n": 9, "previsto": 83.3, "reale": 77.8}], "value_giocate": 386, "value_roi": -9.5}, "live": {"registrate": 73, "valutate": 14, "senza_prova_temporale": 58, "hit_1x2": 50.0, "brier": 0.5971}, "proposte": {"registrate": 30, "valutate": 29, "per_tipo": {"P1": {"registrate": 15, "valutate": 15, "vinte": 6, "prob_media": 0.351, "brier": 0.239}, "quota:equa": {"registrate": 23, "valutate": 23, "vinte": 6, "prob_media": 0.3213, "brier": 0.1862}, "P2": {"registrate": 7, "valutate": 7, "vinte": 1, "prob_media": 0.2951, "brier": 0.1456}, "P2S": {"registrate": 8, "valutate": 7, "vinte": 1, "prob_media": 0.2499, "brier": 0.1325}, "quota:reale": {"registrate": 7, "valutate": 6, "vinte": 2, "prob_media": 0.2817, "brier": 0.2083}}, "settimane": {"2026-11-16": {"registrate": 16, "valutate": 16}, "2026-11-23": {"registrate": 7, "valutate": 7}, "2026-11-30": {"registrate": 7, "valutate": 6}}, "fasce": [{"fascia": "meno del 20%", "n": 1, "previsto": 19.4, "reale": 0.0}, {"fascia": "20-30%", "n": 10, "previsto": 27.1, "reale": 20.0}, {"fascia": "30-40%", "n": 18, "previsto": 34.3, "reale": 33.3}, {"fascia": "40% o piu'", "n": 0, "previsto": null, "reale": null}], "min_campione": 30, "traguardi": [30, 100, 400, 1600]}, "apprendimento": {"w": 1.0, "a": 0.0, "storia": [], "modalita": "congelata", "config_id": "baseline-effettiva-2026-11-15-v1"}, "aggiornato": "05/12/2026 08:10"};/*ENDTRACK*/
     const DATA_PRO = {
   "serie-a": {
     "nome": "Serie A (Italia)",
@@ -40022,7 +40022,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -40524,7 +40524,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -41026,7 +41026,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -41528,7 +41528,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -42030,7 +42030,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -42532,7 +42532,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -43034,7 +43034,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -43536,7 +43536,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -44038,7 +44038,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -44540,7 +44540,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -45042,7 +45042,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -45544,7 +45544,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -46046,7 +46046,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -46548,7 +46548,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -47050,7 +47050,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -47552,7 +47552,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -48054,7 +48054,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -48556,7 +48556,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -49064,7 +49064,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -49566,7 +49566,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -50068,7 +50068,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -50570,7 +50570,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -51072,7 +51072,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -51574,7 +51574,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -52076,7 +52076,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -52578,7 +52578,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -53080,7 +53080,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -53582,7 +53582,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -54084,7 +54084,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -54586,7 +54586,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -55088,7 +55088,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -55590,7 +55590,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -56092,7 +56092,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -56594,7 +56594,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -57096,7 +57096,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -57598,7 +57598,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -58106,7 +58106,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -58608,7 +58608,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -59110,7 +59110,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -59612,7 +59612,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -60114,7 +60114,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -60616,7 +60616,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -61118,7 +61118,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -61620,7 +61620,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -62122,7 +62122,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -62624,7 +62624,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -63126,7 +63126,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -63628,7 +63628,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -64130,7 +64130,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -64632,7 +64632,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -65134,7 +65134,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -65636,7 +65636,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -66138,7 +66138,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -66640,7 +66640,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 54,
               "senza_prova_temporale": 72,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -67021,7 +67021,7 @@ let LETTURA_ATTUALE = 1;
       "w_dom": 0.25,
       "aperte": 54,
       "senza_prova_temporale": 72,
-      "aggiornato": "04/12/2026 23:20"
+      "aggiornato": "05/12/2026 08:10"
     }
   },
   "europa": {
@@ -67179,7 +67179,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 18,
               "senza_prova_temporale": 18,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -67681,7 +67681,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 18,
               "senza_prova_temporale": 18,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -68183,7 +68183,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 18,
               "senza_prova_temporale": 18,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -68685,7 +68685,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 18,
               "senza_prova_temporale": 18,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -69187,7 +69187,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 18,
               "senza_prova_temporale": 18,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -69689,7 +69689,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 18,
               "senza_prova_temporale": 18,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -70191,7 +70191,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 18,
               "senza_prova_temporale": 18,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -70693,7 +70693,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 18,
               "senza_prova_temporale": 18,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -71195,7 +71195,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 18,
               "senza_prova_temporale": 18,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -71697,7 +71697,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 18,
               "senza_prova_temporale": 18,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -72199,7 +72199,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 18,
               "senza_prova_temporale": 18,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -72701,7 +72701,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 18,
               "senza_prova_temporale": 18,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -73203,7 +73203,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 18,
               "senza_prova_temporale": 18,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -73705,7 +73705,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 18,
               "senza_prova_temporale": 18,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -74207,7 +74207,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 18,
               "senza_prova_temporale": 18,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -74709,7 +74709,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 18,
               "senza_prova_temporale": 18,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -75211,7 +75211,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 18,
               "senza_prova_temporale": 18,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -75713,7 +75713,7 @@ let LETTURA_ATTUALE = 1;
               "w_dom": 0.25,
               "aperte": 18,
               "senza_prova_temporale": 18,
-              "aggiornato": "04/12/2026 23:20"
+              "aggiornato": "05/12/2026 08:10"
             },
             "heat": {
               "k": 4,
@@ -76094,7 +76094,7 @@ let LETTURA_ATTUALE = 1;
       "w_dom": 0.25,
       "aperte": 18,
       "senza_prova_temporale": 18,
-      "aggiornato": "04/12/2026 23:20"
+      "aggiornato": "05/12/2026 08:10"
     }
   }
 };
