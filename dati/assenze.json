@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T08:09+00:00",
+ "aggiornato": "2026-12-05T14:01+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
@@ -219,8 +219,8 @@
    "casa": "Chelsea FC",
    "ospite": "Liverpool FC",
    "giorno": "2026-12-05",
-   "ora": "13:30",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   },
@@ -439,8 +439,8 @@
    "casa": "Real Racing Club de Santander",
    "ospite": "RC Deportivo La Coruña",
    "giorno": "2026-12-05",
-   "ora": "14:00",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   },
