@@ -1,31 +1,9 @@
 {
- "aggiornato": "2026-12-07T14:25+00:00",
+ "aggiornato": "2026-12-07T23:26+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
  "partite": [
-  {
-   "id": 558506,
-   "lega": "serie-a",
-   "casa": "Venezia FC",
-   "ospite": "US Sassuolo Calcio",
-   "giorno": "2026-12-07",
-   "ora": "18:30",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
-   "id": 558503,
-   "lega": "serie-a",
-   "casa": "ACF Fiorentina",
-   "ospite": "Cagliari Calcio",
-   "giorno": "2026-12-07",
-   "ora": "20:45",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
   {
    "id": 558491,
    "lega": "serie-a",
@@ -137,6 +115,28 @@
    "controllato": null
   },
   {
+   "id": 558482,
+   "lega": "serie-a",
+   "casa": "Frosinone Calcio",
+   "ospite": "SS Lazio",
+   "giorno": "2026-12-18",
+   "ora": "18:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 558486,
+   "lega": "serie-a",
+   "casa": "US Lecce",
+   "ospite": "FC Internazionale Milano",
+   "giorno": "2026-12-18",
+   "ora": "20:45",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
    "id": 560686,
    "lega": "premier",
    "casa": "Ipswich Town FC",
@@ -241,17 +241,6 @@
    "casa": "Hull City AFC",
    "ospite": "Tottenham Hotspur FC",
    "giorno": "2026-12-14",
-   "ora": "21:00",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
-   "id": 564769,
-   "lega": "liga",
-   "casa": "Sevilla FC",
-   "ospite": "Málaga CF",
-   "giorno": "2026-12-07",
    "ora": "21:00",
    "stato": "TIMED",
    "assenze": null,
@@ -473,6 +462,17 @@
    "ospite": "Bayer 04 Leverkusen",
    "giorno": "2026-12-13",
    "ora": "19:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 565894,
+   "lega": "bundesliga",
+   "casa": "FC Bayern München",
+   "ospite": "SV Werder Bremen",
+   "giorno": "2026-12-18",
+   "ora": "20:30",
    "stato": "TIMED",
    "assenze": null,
    "controllato": null
