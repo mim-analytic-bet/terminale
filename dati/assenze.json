@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08T14:15+00:00",
+ "aggiornato": "2026-12-08T23:25+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
@@ -137,6 +137,39 @@
    "controllato": null
   },
   {
+   "id": 558480,
+   "lega": "serie-a",
+   "casa": "US Sassuolo Calcio",
+   "ospite": "Parma Calcio 1913",
+   "giorno": "2026-12-19",
+   "ora": "15:00",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 558479,
+   "lega": "serie-a",
+   "casa": "AC Milan",
+   "ospite": "Como 1907",
+   "giorno": "2026-12-19",
+   "ora": "18:00",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 558481,
+   "lega": "serie-a",
+   "casa": "AS Roma",
+   "ospite": "Juventus FC",
+   "giorno": "2026-12-19",
+   "ora": "20:45",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
    "id": 560686,
    "lega": "premier",
    "casa": "Ipswich Town FC",
@@ -242,6 +275,61 @@
    "ospite": "Tottenham Hotspur FC",
    "giorno": "2026-12-14",
    "ora": "21:00",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 560695,
+   "lega": "premier",
+   "casa": "Brentford FC",
+   "ospite": "Newcastle United FC",
+   "giorno": "2026-12-19",
+   "ora": "13:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 560692,
+   "lega": "premier",
+   "casa": "Leeds United FC",
+   "ospite": "Fulham FC",
+   "giorno": "2026-12-19",
+   "ora": "16:00",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 560696,
+   "lega": "premier",
+   "casa": "Manchester City FC",
+   "ospite": "Hull City AFC",
+   "giorno": "2026-12-19",
+   "ora": "16:00",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 560698,
+   "lega": "premier",
+   "casa": "AFC Bournemouth",
+   "ospite": "Coventry City FC",
+   "giorno": "2026-12-19",
+   "ora": "16:00",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 560700,
+   "lega": "premier",
+   "casa": "Liverpool FC",
+   "ospite": "Tottenham Hotspur FC",
+   "giorno": "2026-12-19",
+   "ora": "18:30",
    "stato": "TIMED",
    "assenze": null,
    "controllato": null
@@ -368,6 +456,50 @@
    "controllato": null
   },
   {
+   "id": 564797,
+   "lega": "liga",
+   "casa": "Sevilla FC",
+   "ospite": "Real Racing Club de Santander",
+   "giorno": "2026-12-19",
+   "ora": "14:00",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 564791,
+   "lega": "liga",
+   "casa": "Valencia CF",
+   "ospite": "RCD Espanyol de Barcelona",
+   "giorno": "2026-12-19",
+   "ora": "16:15",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 564792,
+   "lega": "liga",
+   "casa": "CA Osasuna",
+   "ospite": "Villarreal CF",
+   "giorno": "2026-12-19",
+   "ora": "18:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 564793,
+   "lega": "liga",
+   "casa": "FC Barcelona",
+   "ospite": "Real Sociedad de Fútbol",
+   "giorno": "2026-12-19",
+   "ora": "21:00",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
    "id": 565888,
    "lega": "bundesliga",
    "casa": "Hamburger SV",
@@ -473,6 +605,61 @@
    "ospite": "SV Werder Bremen",
    "giorno": "2026-12-18",
    "ora": "20:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 565895,
+   "lega": "bundesliga",
+   "casa": "SV 07 Elversberg",
+   "ospite": "Hamburger SV",
+   "giorno": "2026-12-19",
+   "ora": "15:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 565896,
+   "lega": "bundesliga",
+   "casa": "Bayer 04 Leverkusen",
+   "ospite": "Eintracht Frankfurt",
+   "giorno": "2026-12-19",
+   "ora": "15:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 565899,
+   "lega": "bundesliga",
+   "casa": "1. FSV Mainz 05",
+   "ospite": "1. FC Köln",
+   "giorno": "2026-12-19",
+   "ora": "15:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 565901,
+   "lega": "bundesliga",
+   "casa": "FC Augsburg",
+   "ospite": "SC Paderborn 07",
+   "giorno": "2026-12-19",
+   "ora": "15:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 565898,
+   "lega": "bundesliga",
+   "casa": "RB Leipzig",
+   "ospite": "Borussia Dortmund",
+   "giorno": "2026-12-19",
+   "ora": "18:30",
    "stato": "TIMED",
    "assenze": null,
    "controllato": null
