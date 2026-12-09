@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09T08:56+00:00",
+ "aggiornato": "2026-12-09T14:51+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
@@ -340,8 +340,8 @@
    "casa": "Rayo Vallecano de Madrid",
    "ospite": "Athletic Club",
    "giorno": "2026-12-09",
-   "ora": "20:00",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "CANCELLED",
    "assenze": null,
    "controllato": null
   },
