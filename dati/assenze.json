@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T14:52+00:00",
+ "aggiornato": "2026-12-10T23:42+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
@@ -434,6 +434,17 @@
    "controllato": null
   },
   {
+   "id": 560701,
+   "lega": "premier",
+   "casa": "Chelsea FC",
+   "ospite": "Aston Villa FC",
+   "giorno": "2026-12-21",
+   "ora": "21:00",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
    "id": 564783,
    "lega": "liga",
    "casa": "Elche CF",
@@ -637,6 +648,17 @@
    "casa": "RC Deportivo La Coruña",
    "ospite": "Real Madrid CF",
    "giorno": "2026-12-20",
+   "ora": "21:00",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 564788,
+   "lega": "liga",
+   "casa": "Athletic Club",
+   "ospite": "Real Betis Balompié",
+   "giorno": "2026-12-21",
    "ora": "21:00",
    "stato": "TIMED",
    "assenze": null,
