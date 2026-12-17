@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T21:33+00:00",
+ "aggiornato": "2026-12-17T02:36+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
@@ -297,6 +297,39 @@
    "ospite": "Manchester City FC",
    "giorno": "2026-12-26",
    "ora": "21:00",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 560706,
+   "lega": "premier",
+   "casa": "Coventry City FC",
+   "ospite": "Chelsea FC",
+   "giorno": "2026-12-27",
+   "ora": "15:00",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 560703,
+   "lega": "premier",
+   "casa": "Manchester United FC",
+   "ospite": "Nottingham Forest FC",
+   "giorno": "2026-12-27",
+   "ora": "17:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 560704,
+   "lega": "premier",
+   "casa": "Crystal Palace FC",
+   "ospite": "Arsenal FC",
+   "giorno": "2026-12-27",
+   "ora": "20:00",
    "stato": "TIMED",
    "assenze": null,
    "controllato": null
