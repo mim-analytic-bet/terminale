@@ -1,31 +1,9 @@
 {
- "aggiornato": "2026-12-18T17:59+00:00",
+ "aggiornato": "2026-12-19T01:27+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
  "partite": [
-  {
-   "id": 558482,
-   "lega": "serie-a",
-   "casa": "Frosinone Calcio",
-   "ospite": "SS Lazio",
-   "giorno": "2026-12-18",
-   "ora": "18:30",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
-   "id": 558486,
-   "lega": "serie-a",
-   "casa": "US Lecce",
-   "ospite": "FC Internazionale Milano",
-   "giorno": "2026-12-18",
-   "ora": "20:45",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
   {
    "id": 558480,
    "lega": "serie-a",
@@ -335,6 +313,39 @@
    "controllato": null
   },
   {
+   "id": 560716,
+   "lega": "premier",
+   "casa": "Hull City AFC",
+   "ospite": "Leeds United FC",
+   "giorno": "2026-12-29",
+   "ora": "20:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 560719,
+   "lega": "premier",
+   "casa": "Tottenham Hotspur FC",
+   "ospite": "Brighton & Hove Albion FC",
+   "giorno": "2026-12-29",
+   "ora": "20:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 560720,
+   "lega": "premier",
+   "casa": "Everton FC",
+   "ospite": "Manchester City FC",
+   "giorno": "2026-12-29",
+   "ora": "21:15",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
    "id": 564797,
    "lega": "liga",
    "casa": "Sevilla FC",
@@ -440,17 +451,6 @@
    "ospite": "Real Betis Balompié",
    "giorno": "2026-12-21",
    "ora": "21:00",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
-   "id": 565894,
-   "lega": "bundesliga",
-   "casa": "FC Bayern München",
-   "ospite": "SV Werder Bremen",
-   "giorno": "2026-12-18",
-   "ora": "20:30",
    "stato": "TIMED",
    "assenze": null,
    "controllato": null
