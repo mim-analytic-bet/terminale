@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T01:12+00:00",
+ "aggiornato": "2026-12-20T12:58+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
@@ -10,8 +10,8 @@
    "casa": "ACF Fiorentina",
    "ospite": "Bologna FC 1909",
    "giorno": "2026-12-20",
-   "ora": "12:30",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   },
