@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T16:27+00:00",
+ "aggiornato": "2026-12-21T21:29+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
@@ -10,8 +10,8 @@
    "casa": "Chelsea FC",
    "ospite": "Aston Villa FC",
    "giorno": "2026-12-21",
-   "ora": "21:00",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   },
@@ -241,8 +241,8 @@
    "casa": "Athletic Club",
    "ospite": "Real Betis Balompié",
    "giorno": "2026-12-21",
-   "ora": "21:00",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   }
