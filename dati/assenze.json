@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T19:25+00:00",
+ "aggiornato": "2026-12-25T02:40+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
@@ -538,6 +538,17 @@
    "casa": "RC Celta de Vigo",
    "ospite": "RC Deportivo La Coruña",
    "giorno": "2027-01-03",
+   "ora": "21:00",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 564803,
+   "lega": "liga",
+   "casa": "Real Betis Balompié",
+   "ospite": "Deportivo Alavés",
+   "giorno": "2027-01-04",
    "ora": "21:00",
    "stato": "TIMED",
    "assenze": null,
