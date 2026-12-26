@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T19:13+00:00",
+ "aggiornato": "2026-12-26T02:27+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
@@ -109,6 +109,39 @@
    "casa": "Bologna FC 1909",
    "ospite": "Juventus FC",
    "giorno": "2027-01-03",
+   "ora": "20:45",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 558461,
+   "lega": "serie-a",
+   "casa": "Genoa CFC",
+   "ospite": "AC Monza",
+   "giorno": "2027-01-05",
+   "ora": "18:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 558462,
+   "lega": "serie-a",
+   "casa": "Venezia FC",
+   "ospite": "AS Roma",
+   "giorno": "2027-01-05",
+   "ora": "18:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 558464,
+   "lega": "serie-a",
+   "casa": "AC Milan",
+   "ospite": "ACF Fiorentina",
+   "giorno": "2027-01-05",
    "ora": "20:45",
    "stato": "TIMED",
    "assenze": null,
@@ -440,6 +473,61 @@
    "ospite": "Tottenham Hotspur FC",
    "giorno": "2027-01-03",
    "ora": "17:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 560732,
+   "lega": "premier",
+   "casa": "Arsenal FC",
+   "ospite": "Brentford FC",
+   "giorno": "2027-01-05",
+   "ora": "20:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 560735,
+   "lega": "premier",
+   "casa": "Brighton & Hove Albion FC",
+   "ospite": "AFC Bournemouth",
+   "giorno": "2027-01-05",
+   "ora": "20:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 560736,
+   "lega": "premier",
+   "casa": "Nottingham Forest FC",
+   "ospite": "Hull City AFC",
+   "giorno": "2027-01-05",
+   "ora": "20:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 560738,
+   "lega": "premier",
+   "casa": "Everton FC",
+   "ospite": "Aston Villa FC",
+   "giorno": "2027-01-05",
+   "ora": "20:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 560739,
+   "lega": "premier",
+   "casa": "Sunderland AFC",
+   "ospite": "Liverpool FC",
+   "giorno": "2027-01-05",
+   "ora": "21:15",
    "stato": "TIMED",
    "assenze": null,
    "controllato": null
