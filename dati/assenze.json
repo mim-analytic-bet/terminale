@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T13:54+00:00",
+ "aggiornato": "2026-12-26T17:56+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
@@ -154,7 +154,7 @@
    "ospite": "Leeds United FC",
    "giorno": "2026-12-26",
    "ora": null,
-   "stato": "IN_PLAY",
+   "stato": "FINISHED",
    "assenze": null,
    "controllato": null
   },
@@ -164,8 +164,8 @@
    "casa": "Everton FC",
    "ospite": "Sunderland AFC",
    "giorno": "2026-12-26",
-   "ora": "16:00",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "FINISHED",
    "assenze": null,
    "controllato": null
   },
@@ -175,8 +175,8 @@
    "casa": "Fulham FC",
    "ospite": "Brighton & Hove Albion FC",
    "giorno": "2026-12-26",
-   "ora": "16:00",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "FINISHED",
    "assenze": null,
    "controllato": null
   },
@@ -186,8 +186,8 @@
    "casa": "Tottenham Hotspur FC",
    "ospite": "AFC Bournemouth",
    "giorno": "2026-12-26",
-   "ora": "16:00",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "FINISHED",
    "assenze": null,
    "controllato": null
   },
@@ -197,8 +197,8 @@
    "casa": "Ipswich Town FC",
    "ospite": "Brentford FC",
    "giorno": "2026-12-26",
-   "ora": "16:00",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "FINISHED",
    "assenze": null,
    "controllato": null
   },
@@ -208,8 +208,8 @@
    "casa": "Hull City AFC",
    "ospite": "Liverpool FC",
    "giorno": "2026-12-26",
-   "ora": "18:30",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   },
