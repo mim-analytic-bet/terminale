@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T02:27+00:00",
+ "aggiornato": "2026-12-26T13:54+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
@@ -153,8 +153,8 @@
    "casa": "Aston Villa FC",
    "ospite": "Leeds United FC",
    "giorno": "2026-12-26",
-   "ora": "13:30",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   },
