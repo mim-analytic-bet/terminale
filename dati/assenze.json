@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T01:44+00:00",
+ "aggiornato": "2026-12-27T14:07+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
@@ -208,8 +208,8 @@
    "casa": "Coventry City FC",
    "ospite": "Chelsea FC",
    "giorno": "2026-12-27",
-   "ora": "15:00",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   },
