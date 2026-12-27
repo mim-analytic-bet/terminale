@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T14:07+00:00",
+ "aggiornato": "2026-12-27T18:22+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
@@ -209,7 +209,7 @@
    "ospite": "Chelsea FC",
    "giorno": "2026-12-27",
    "ora": null,
-   "stato": "IN_PLAY",
+   "stato": "FINISHED",
    "assenze": null,
    "controllato": null
   },
@@ -219,8 +219,8 @@
    "casa": "Manchester United FC",
    "ospite": "Nottingham Forest FC",
    "giorno": "2026-12-27",
-   "ora": "17:30",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   },
