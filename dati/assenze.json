@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T17:24+00:00",
+ "aggiornato": "2026-12-28T23:13+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
@@ -660,6 +660,28 @@
    "ospite": "Deportivo Alavés",
    "giorno": "2027-01-04",
    "ora": "21:00",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 564809,
+   "lega": "liga",
+   "casa": "Elche CF",
+   "ospite": "Getafe CF",
+   "giorno": "2027-01-08",
+   "ora": "21:00",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 565908,
+   "lega": "bundesliga",
+   "casa": "Borussia Dortmund",
+   "ospite": "1. FSV Mainz 05",
+   "giorno": "2027-01-08",
+   "ora": "20:30",
    "stato": "TIMED",
    "assenze": null,
    "controllato": null
