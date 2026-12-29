@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T15:31+00:00",
+ "aggiornato": "2026-12-29T20:39+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
@@ -230,8 +230,8 @@
    "casa": "Hull City AFC",
    "ospite": "Leeds United FC",
    "giorno": "2026-12-29",
-   "ora": "20:30",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   },
@@ -241,8 +241,8 @@
    "casa": "Tottenham Hotspur FC",
    "ospite": "Brighton & Hove Albion FC",
    "giorno": "2026-12-29",
-   "ora": "20:30",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   },
@@ -252,8 +252,8 @@
    "casa": "Everton FC",
    "ospite": "Manchester City FC",
    "giorno": "2026-12-29",
-   "ora": "21:15",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   },
