@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-30T14:48+00:00",
+ "aggiornato": "2026-12-30T20:05+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
@@ -263,8 +263,8 @@
    "casa": "Fulham FC",
    "ospite": "Arsenal FC",
    "giorno": "2026-12-30",
-   "ora": "20:30",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   },
@@ -274,8 +274,8 @@
    "casa": "Coventry City FC",
    "ospite": "Brentford FC",
    "giorno": "2026-12-30",
-   "ora": "20:30",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   },
@@ -285,8 +285,8 @@
    "casa": "Newcastle United FC",
    "ospite": "Nottingham Forest FC",
    "giorno": "2026-12-30",
-   "ora": "20:30",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   },
@@ -296,8 +296,8 @@
    "casa": "Manchester United FC",
    "ospite": "Sunderland AFC",
    "giorno": "2026-12-30",
-   "ora": "20:30",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   },
@@ -307,8 +307,8 @@
    "casa": "Crystal Palace FC",
    "ospite": "AFC Bournemouth",
    "giorno": "2026-12-30",
-   "ora": "20:30",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   },
