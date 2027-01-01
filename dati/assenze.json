@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T20:26+00:00",
+ "aggiornato": "2027-01-01T02:56+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
@@ -307,6 +307,28 @@
    "casa": "FC Internazionale Milano",
    "ospite": "Juventus FC",
    "giorno": "2027-01-10",
+   "ora": "20:45",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 558456,
+   "lega": "serie-a",
+   "casa": "Cagliari Calcio",
+   "ospite": "US Sassuolo Calcio",
+   "giorno": "2027-01-11",
+   "ora": "18:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 558450,
+   "lega": "serie-a",
+   "casa": "Udinese Calcio",
+   "ospite": "SSC Napoli",
+   "giorno": "2027-01-11",
    "ora": "20:45",
    "stato": "TIMED",
    "assenze": null,
@@ -736,6 +758,17 @@
    "casa": "CA Osasuna",
    "ospite": "FC Barcelona",
    "giorno": "2027-01-10",
+   "ora": "21:00",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 564815,
+   "lega": "liga",
+   "casa": "Sevilla FC",
+   "ospite": "RC Celta de Vigo",
+   "giorno": "2027-01-11",
    "ora": "21:00",
    "stato": "TIMED",
    "assenze": null,
