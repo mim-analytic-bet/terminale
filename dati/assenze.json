@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-02T14:11+00:00",
+ "aggiornato": "2027-01-02T18:52+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
@@ -22,7 +22,7 @@
    "ospite": "Venezia FC",
    "giorno": "2027-01-02",
    "ora": null,
-   "stato": "IN_PLAY",
+   "stato": "FINISHED",
    "assenze": null,
    "controllato": null
   },
@@ -33,7 +33,7 @@
    "ospite": "SS Lazio",
    "giorno": "2027-01-02",
    "ora": null,
-   "stato": "IN_PLAY",
+   "stato": "FINISHED",
    "assenze": null,
    "controllato": null
   },
@@ -43,8 +43,8 @@
    "casa": "AS Roma",
    "ospite": "Frosinone Calcio",
    "giorno": "2027-01-02",
-   "ora": "18:00",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   },
@@ -341,7 +341,7 @@
    "ospite": "Manchester United FC",
    "giorno": "2027-01-02",
    "ora": null,
-   "stato": "IN_PLAY",
+   "stato": "FINISHED",
    "assenze": null,
    "controllato": null
   },
@@ -351,8 +351,8 @@
    "casa": "Brentford FC",
    "ospite": "Crystal Palace FC",
    "giorno": "2027-01-02",
-   "ora": "16:00",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "FINISHED",
    "assenze": null,
    "controllato": null
   },
@@ -362,8 +362,8 @@
    "casa": "Arsenal FC",
    "ospite": "Ipswich Town FC",
    "giorno": "2027-01-02",
-   "ora": "16:00",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "FINISHED",
    "assenze": null,
    "controllato": null
   },
@@ -373,8 +373,8 @@
    "casa": "Sunderland AFC",
    "ospite": "Hull City AFC",
    "giorno": "2027-01-02",
-   "ora": "16:00",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "FINISHED",
    "assenze": null,
    "controllato": null
   },
@@ -384,8 +384,8 @@
    "casa": "Liverpool FC",
    "ospite": "Coventry City FC",
    "giorno": "2027-01-02",
-   "ora": "16:00",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "FINISHED",
    "assenze": null,
    "controllato": null
   },
@@ -395,8 +395,8 @@
    "casa": "Nottingham Forest FC",
    "ospite": "Fulham FC",
    "giorno": "2027-01-02",
-   "ora": "16:00",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "FINISHED",
    "assenze": null,
    "controllato": null
   },
@@ -406,8 +406,8 @@
    "casa": "AFC Bournemouth",
    "ospite": "Aston Villa FC",
    "giorno": "2027-01-02",
-   "ora": "18:30",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   },
@@ -550,7 +550,7 @@
    "ospite": "Club Atlético de Madrid",
    "giorno": "2027-01-02",
    "ora": null,
-   "stato": "IN_PLAY",
+   "stato": "FINISHED",
    "assenze": null,
    "controllato": null
   },
@@ -560,8 +560,8 @@
    "casa": "Levante UD",
    "ospite": "Valencia CF",
    "giorno": "2027-01-02",
-   "ora": "16:15",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "FINISHED",
    "assenze": null,
    "controllato": null
   },
@@ -571,8 +571,8 @@
    "casa": "Real Sociedad de Fútbol",
    "ospite": "CA Osasuna",
    "giorno": "2027-01-02",
-   "ora": "18:30",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   },
@@ -912,8 +912,8 @@
    "casa": "Stade Brestois 29",
    "ospite": "Olympique de Marseille",
    "giorno": "2027-01-02",
-   "ora": "17:00",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "FINISHED",
    "assenze": null,
    "controllato": null
   },
