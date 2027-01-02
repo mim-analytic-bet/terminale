@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T20:41+00:00",
+ "aggiornato": "2027-01-02T02:46+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
@@ -330,17 +330,6 @@
    "ospite": "SSC Napoli",
    "giorno": "2027-01-11",
    "ora": "20:45",
-   "stato": "TIMED",
-   "assenze": null,
-   "controllato": null
-  },
-  {
-   "id": 560724,
-   "lega": "premier",
-   "casa": "Leeds United FC",
-   "ospite": "Everton FC",
-   "giorno": "2027-01-01",
-   "ora": "21:00",
    "stato": "TIMED",
    "assenze": null,
    "controllato": null
@@ -869,6 +858,50 @@
    "ospite": "Bayer 04 Leverkusen",
    "giorno": "2027-01-10",
    "ora": "17:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 565914,
+   "lega": "bundesliga",
+   "casa": "RB Leipzig",
+   "ospite": "VfB Stuttgart",
+   "giorno": "2027-01-12",
+   "ora": "18:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 565911,
+   "lega": "bundesliga",
+   "casa": "1. FSV Mainz 05",
+   "ospite": "TSG 1899 Hoffenheim",
+   "giorno": "2027-01-12",
+   "ora": "20:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 565917,
+   "lega": "bundesliga",
+   "casa": "FC Augsburg",
+   "ospite": "Borussia Mönchengladbach",
+   "giorno": "2027-01-12",
+   "ora": "20:30",
+   "stato": "TIMED",
+   "assenze": null,
+   "controllato": null
+  },
+  {
+   "id": 565919,
+   "lega": "bundesliga",
+   "casa": "1. FC Köln",
+   "ospite": "Borussia Dortmund",
+   "giorno": "2027-01-12",
+   "ora": "20:30",
    "stato": "TIMED",
    "assenze": null,
    "controllato": null
