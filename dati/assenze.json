@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-02T02:46+00:00",
+ "aggiornato": "2027-01-02T14:11+00:00",
  "fonte": "football-data.org",
  "stato": "ok",
  "errori": [],
@@ -10,8 +10,8 @@
    "casa": "Cagliari Calcio",
    "ospite": "Genoa CFC",
    "giorno": "2027-01-02",
-   "ora": "12:30",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "FINISHED",
    "assenze": null,
    "controllato": null
   },
@@ -21,8 +21,8 @@
    "casa": "Torino FC",
    "ospite": "Venezia FC",
    "giorno": "2027-01-02",
-   "ora": "15:00",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   },
@@ -32,8 +32,8 @@
    "casa": "ACF Fiorentina",
    "ospite": "SS Lazio",
    "giorno": "2027-01-02",
-   "ora": "15:00",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   },
@@ -340,8 +340,8 @@
    "casa": "Brighton & Hove Albion FC",
    "ospite": "Manchester United FC",
    "giorno": "2027-01-02",
-   "ora": "13:30",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   },
@@ -549,8 +549,8 @@
    "casa": "Rayo Vallecano de Madrid",
    "ospite": "Club Atlético de Madrid",
    "giorno": "2027-01-02",
-   "ora": "14:00",
-   "stato": "TIMED",
+   "ora": null,
+   "stato": "IN_PLAY",
    "assenze": null,
    "controllato": null
   },
